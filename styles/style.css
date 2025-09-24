@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+:root {
+    --blue-600: hsl(185, 75%, 39%);
+    --navy-950: hsl(229, 23%, 23%);
+    --gray-500: hsl(227, 10%, 46%);
+    --gray-100: hsl(225, 10%, 92%);
+}
+
+body {
+    font-family: Kumbh Sans, sans-serif;
+    font-size: 18px;
+    background-image: 
+        url("../images/bg-pattern-top.svg"),
+        url("../images/bg-pattern-bottom.svg");
+    background-repeat: no-repeat;
+    background-color: var(--blue-600);    
+    background-size: cover;
+}
+
+.card {
+    width: min(100%, 327px);
+    margin: 147px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;    
+    text-align: center;    
+}
+
+.card__details {
+    padding: 15px;
+}
+
+.card__hero {
+    position: relative;
+    height: 140px;
+    background: white;
+    margin-block-end: 55px;
+}
+
+.hero__bg {
+    position: absolute;
+    inset: 0;
+    height: 140px;    
+}
+
+.hero__img {
+    border-radius: 50%;
+    border: 4px solid white;
+    position: absolute;
+    top: 87px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.asl__name {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.asl__age {
+    color: var(--gray-500);
+}
+
+.asl__location {
+    font-size: 14px;
+    color: var(--gray-500);
+    margin-block: 5px 22px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: var(--gray-100);
+    margin-block-end: 22px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-block-end: 9px;
+    padding-inline: 7px 15px;
+}
+
+.stats__value {
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.stats__label {
+    font-size: 10px;
+    color: var(--gray-500);
+    letter-spacing: 2px;
+}
+
+@media (width >= 600px) {
+    .card {
+        width: min(100%, 350px);
+        margin: 173px auto;
+    }
+
+    .asl__name {
+        margin-inline-end: 5px;
+    }
+    
+}
