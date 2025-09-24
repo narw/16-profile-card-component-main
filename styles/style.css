@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap");
 
 :root {
     --blue-600: hsl(185, 75%, 39%);
@@ -10,11 +10,11 @@
 body {
     font-family: Kumbh Sans, sans-serif;
     font-size: 18px;
-    background-image: 
-        url("../images/bg-pattern-top.svg"),
+    background-image: url("../images/bg-pattern-top.svg"),
         url("../images/bg-pattern-bottom.svg");
+    background-position: bottom 40vh right 48vw, top 44vh left 45vw;
     background-repeat: no-repeat;
-    background-color: var(--blue-600);    
+    background-color: var(--blue-600);
     background-size: cover;
 }
 
@@ -23,8 +23,8 @@ body {
     margin: 147px auto;
     border-radius: 15px;
     overflow: hidden;
-    background: white;    
-    text-align: center;    
+    background: white;
+    text-align: center;
 }
 
 .card__details {
@@ -41,7 +41,7 @@ body {
 .hero__bg {
     position: absolute;
     inset: 0;
-    height: 140px;    
+    height: 140px;
 }
 
 .hero__img {
@@ -102,5 +102,4 @@ hr {
     .asl__name {
         margin-inline-end: 5px;
     }
-    
 }
